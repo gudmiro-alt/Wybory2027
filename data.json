@@ -1,10 +1,10 @@
 {
  "updated": "2026-12-08T05:02:13Z",
- "checked": "2026-12-08T05:02:13Z",
+ "checked": "2026-12-08T18:25:13Z",
  "status": {
   "ewAvg": "ok",
-  "apAvg": "błąd: 429 Client Error: Too Many Requests for url: https://atlaspolityczny.pl/sondaze/",
-  "ppAvg": "błąd: HTTPSConnectionPool(host='politpro.eu', port=443): Read timed out. (read timeout"
+  "apAvg": "ok",
+  "ppAvg": "ok"
  },
  "sources": {
   "ewAvg": {
