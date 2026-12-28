@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-27T23:53:48Z",
- "checked": "2026-12-28T06:31:26Z",
+ "updated": "2026-12-28T19:00:32Z",
+ "checked": "2026-12-28T19:00:32Z",
  "status": {
   "ewAvg": "ok",
-  "apAvg": "błąd: 429 Client Error: Too Many Requests for url: https://atlaspolityczny.pl/sondaze/",
+  "apAvg": "ok",
   "ppAvg": "ok"
  },
  "sources": {
@@ -22,7 +22,7 @@
    "KO": 32.6,
    "PIS": 23.0,
    "KONF": 13.2,
-   "KPP": 8.9,
+   "KPP": 9.0,
    "LEWICA": 6.1,
    "R+": 5.2,
    "RAZEM": 5.2,
